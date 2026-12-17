@@ -88,7 +88,7 @@ Pharmacogenomics-Variant-Explorer/
 │   └── app.py
 ├── results/
 │   ├── figures/
-│   └── tables/
+│   └── csv(summary tables)
 ├── README.md
 ├── LICENSE
 └── .gitignore
